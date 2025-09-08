@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Main Page - Sample Web</title>
+
+  <script
+    src="https://nf4-onprem-demo-4524.stclab.com/content/netfunnel-statics/agents/client/javascript/netfunnel-javascript-agent.js"
+    data-nf-server-url="https://nf4-onprem-demo-4524.stclab.com"
+    data-nf-setting-url="https://nf4-onprem-demo-4524.stclab.com/assets/nf-setting/1/nf-setting.json"
+    data-nf-vwr-page-url="https://nf4-onprem-demo-4524.stclab.com/content/netfunnel-statics/assets/vwr-page/1/index.html"
+    data-nf-error-page-url="https://nf4-onprem-demo-4524.stclab.com/content/netfunnel-statics/assets/vwr-page/error/errorPage.html"
+    data-nf-retry-count="0" data-nf-network-timeout="3000"></script>
+
+  <!-- Prevent FOUC -->
+  <style>
+    .no-fouc {
+      opacity: 0;
+    }
+
+    html.loaded .no-fouc {
+      opacity: 1;
+      transition: opacity 0.1s;
+    }
+  </style>
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="/node_modules/bootstrap/dist/css/bootstrap.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body class="no-fouc">
+  <div class="container">
+    <h1 class="page-title">Sample Web Vanilla JS MPA</h1>
+    <div class="row">
+      <div class="col-md-12">
+        <button id="btn-basic-control-function" class="btn btn-primary btn-main">Basic Control (Code-based
+          Integration)</button>
+      </div>
+      <div class="col-md-12">
+        <button id="btn-sectional-control-function" class="btn btn-success btn-main">Section Control (Code-based
+          Integration)</button>
+      </div>
+      <div class="col-md-12">
+        <button id="btn-basic-control-dynamic" class="btn btn-warning btn-main">Basic Control (URL Triggered
+          Integration)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Application JS -->
+  <script type="module" src="/js/main.js"></script>
+  <!-- Prevent FOUC -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      document.documentElement.classList.add('loaded');
+    });
+  </script>
+</body>
+
+</html>

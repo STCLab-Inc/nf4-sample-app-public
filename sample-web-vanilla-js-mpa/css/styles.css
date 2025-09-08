@@ -1,0 +1,54 @@
+/* Main CSS Styles */
+
+body {
+  font-family: 'Arial', sans-serif;
+  padding-top: 2rem;
+  background-color: #f8f9fa;
+}
+
+/* FOUC prevention */
+.no-fouc { 
+  opacity: 0; 
+}
+
+html.loaded .no-fouc { 
+  opacity: 1; 
+  transition: opacity 0.2s ease-in-out; 
+}
+
+/* Page transition effect */
+.page-transition {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.container {
+  max-width: 800px;
+  animation: fadeIn 0.3s ease-in;
+}
+
+.btn-main {
+  margin: 10px 0;
+  width: 100%;
+  padding: 15px;
+  font-size: 1.1rem;
+  transition: all 0.2s ease;
+}
+
+.btn-main:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.page-title {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.nav-buttons {
+  margin-top: 2rem;
+} 

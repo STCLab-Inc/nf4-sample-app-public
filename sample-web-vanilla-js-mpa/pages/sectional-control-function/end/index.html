@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Section Control (Code-based Integration) Section End - Sample Web</title>
+
+  <script
+    src="https://nf4-onprem-demo-4524.stclab.com/content/netfunnel-statics/agents/client/javascript/netfunnel-javascript-agent.js"
+    data-nf-server-url="https://nf4-onprem-demo-4524.stclab.com"
+    data-nf-setting-url="https://nf4-onprem-demo-4524.stclab.com/assets/nf-setting/1/nf-setting.json"
+    data-nf-vwr-page-url="https://nf4-onprem-demo-4524.stclab.com/content/netfunnel-statics/assets/vwr-page/1/index.html"
+    data-nf-error-page-url="https://nf4-onprem-demo-4524.stclab.com/content/netfunnel-statics/assets/vwr-page/error/errorPage.html"
+    data-nf-retry-count="0" data-nf-network-timeout="3000"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1 class="page-title">Section Control (Code-based Integration) Section End</h1>
+    <div class="row">
+      <div class="col-md-12 text-center">
+        <p>This is the Section Control (Code-based Integration) end page.</p>
+        <div class="nav-buttons">
+          <button id="btn-back-to-main" class="btn btn-primary">Return to Main Page</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application JS -->
+  <script type="module" src="/pages/sectional-control-function/end/script.js"></script>
+  <script>
+    window.addEventListener('load', function () {
+      nfStopSection({ projectKey: 'service_1', segmentKey: 'section_control' }, function (response) {
+        console.log(response);
+      });
+    });
+  </script>
+</body>
+
+</html>
