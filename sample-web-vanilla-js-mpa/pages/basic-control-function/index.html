@@ -7,13 +7,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Basic Control (Code-based Integration) End - Sample Web</title>
 
-  <script
-    src="https://nf4-onprem-demo-4524.stclab.com/content/netfunnel-statics/agents/client/javascript/netfunnel-javascript-agent.js"
-    data-nf-server-url="https://nf4-onprem-demo-4524.stclab.com"
-    data-nf-setting-url="https://nf4-onprem-demo-4524.stclab.com/assets/nf-setting/1/nf-setting.json"
-    data-nf-vwr-page-url="https://nf4-onprem-demo-4524.stclab.com/content/netfunnel-statics/assets/vwr-page/1/index.html"
-    data-nf-error-page-url="https://nf4-onprem-demo-4524.stclab.com/content/netfunnel-statics/assets/vwr-page/error/errorPage.html"
-    data-nf-retry-count="0" data-nf-network-timeout="3000"></script>
+  <!-- NetFunnel Dynamic Loading (Method B) -->
+  <script src="/js/netfunnel-init.js"></script>
 
   <!-- Prevent FOUC -->
   <style>
@@ -59,7 +54,7 @@
       if (typeof nfStop === 'function') {
         nfStop({
           projectKey: 'service_1',
-          segmentKey: 'segKey_8612'
+          segmentKey: 'test_liam_01'
         }, function (response) {
           console.log(response);
         });

@@ -1,0 +1,73 @@
+---
+description: "Defines the project’s commit message convention.  All commit messages must be written in English and follow the extended Conventional Commits style.  This rule is not applied automatically (alwaysApply: false) but should be referenced by the Cursor Agent whenever the user asks to generate, review, or fix commit messages."
+globs:
+  - "**/*"
+alwaysApply: false
+---
+All commit messages **must be written in English** and follow the rules below.
+
+## 1) Header format
+- `<type>(<scope>): <subject>`
+- Example: `feat(auth): add email-based signup flow`
+- Constraints:
+  - `<subject>` max 50 characters
+  - No trailing period
+  - Start with lowercase (unless proper noun)
+
+## 2) Allowed types (broad and future-proof)
+- **docs**: Documentation, guides, examples, screenshots
+- **content**: Product/feature content updates (concepts, how-tos)
+- **feat**: New user-facing capability (UI, API, auth, search, dashboards)
+- **fix**: Bug fixes (typos, broken links, null checks, bad routes)
+- **refactor**: Internal restructuring without behavior change
+- **style**: Formatting only (lint, spacing, wording polish without meaning change)
+- **perf**: Performance-related changes (load time, queries, build speed)
+- **security**: AuthZ/AuthN, secrets handling, headers, validation
+- **i18n**: Translations and locale changes
+- **test**: Tests, fixtures, coverage
+- **build**: Build/deploy configs, bundlers, pipelines
+- **deps**: Dependency updates (lockfiles, plugins, SDKs)
+- **ci**: CI workflows and automation
+- **chore**: Maintenance (README, licenses, meta)
+- **data**: Non-code assets and datasets (images, CSV, JSON content)
+- **ux**: Interaction/IA/visual improvements without new feature
+- **a11y**: Accessibility improvements
+- **revert**: Revert a previous commit
+- **version**: Versioned content or release bookkeeping
+
+## 3) Scope (optional but recommended)
+- Use a short domain or module name.
+- Examples: `auth`, `api`, `portal`, `docs`, `guide`, `search`, `analytics`,
+  `cms`, `ui`, `theme`, `plugin`, `assets`, `infra`, `deploy`, `storage`,
+  `iam`, `billing`, `notification`, `sidebar`, `routing`
+
+## 4) Body
+- Leave one blank line before the body.
+- Wrap at ~72 characters.
+- Explain **what** and **why** (code shows **how**).
+- For notable changes, mention impact, migration notes, or references.
+
+## 5) Footer
+- Issues: `Closes #123`, `Refs #456`
+- Breaking changes: `BREAKING CHANGE: ...` (describe user impact and action)
+- Co-authors: `Co-authored-by: Name <email>`
+
+## 6) Examples
+- `docs(guide): clarify rate limit policy with request/response examples`
+- `feat(search): add semantic query with fallback to keyword`
+- `security(auth): enforce password rotation and audit logging`
+- `fix(api): return 429 with retry-after header on burst traffic`
+- `refactor(ui): split layout into header/content/footer regions`
+- `i18n(ko): translate onboarding and error messages`
+- `perf(assets): compress hero images and defer non-critical fonts`
+- `version: freeze v4 content and start v5 track`
+
+## 7) Forbidden practices
+- Do not write commit messages in non-English languages.
+- Avoid vague subjects like “update”, “misc”, “fix typo”.
+- Do not mix unrelated changes in one commit.
+- Do not add heavy unoptimized assets; follow optimization policies.
+
+## 8) Pull request titles
+- Use the same format `<type>(<scope>): <subject>`.
+- Add screenshots, logs, or checklists when helpful.

@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Sample Android Single Activity</string>
+    
+    <!-- Main Fragment -->
+    <string name="main_title">Sample Android Single Activity</string>
+    <string name="basic_control_function">Basic Control (Code-based Integration)</string>
+    <string name="basic_control_function_desc">Simple linear navigation flow</string>
+    <string name="section_control_function">Section Control (Code-based Integration)</string>
+    <string name="section_control_function_desc">Multi-step navigation flow</string>
+    
+    <!-- Basic Control Function Fragment -->
+    <string name="basic_control_function_end_title">Basic Control (Code-based Integration) Complete</string>
+    <string name="basic_control_function_end_content">This is the completion page for Basic Control (Code-based Integration).</string>
+    
+    <!-- Section Control Section 1 Fragment -->
+    <string name="section_control_section1_title">Section Control (Code-based Integration) Step 1/2</string>
+    <string name="section_control_section1_content">This is step 1/2 page for Section Control (Code-based Integration).</string>
+    <string name="go_to_section2">Go to Step 2/2</string>
+    
+    <!-- Section Control Section 2 Fragment -->
+    <string name="section_control_section2_title">Section Control (Code-based Integration) Step 2/2</string>
+    <string name="section_control_section2_content">This is step 2/2 page for Section Control (Code-based Integration).</string>
+    <string name="go_to_end">Go to Completion Page</string>
+    
+    <!-- Section Control End Fragment -->
+    <string name="section_control_end_title">Section Control (Code-based Integration) Complete</string>
+    <string name="section_control_end_content">This is the completion page for Section Control (Code-based Integration).</string>
+    
+    <!-- Common -->
+    <string name="back_to_main">Back to Main</string>
+    <string name="loading">Loading...</string>
+</resources>

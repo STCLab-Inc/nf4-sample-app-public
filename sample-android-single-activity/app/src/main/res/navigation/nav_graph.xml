@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/mainFragment">
+
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="com.stclab.sample_android_single_activity.ui.fragments.MainFragment"
+        android:label="@string/main_title"
+        tools:layout="@layout/fragment_main">
+        <action
+            android:id="@+id/action_mainFragment_to_basicControlFragment"
+            app:destination="@id/basicControlFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_mainFragment_to_sectionControlSection1Fragment"
+            app:destination="@id/sectionControlSection1Fragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/basicControlFragment"
+        android:name="com.stclab.sample_android_single_activity.ui.fragments.BasicControlFragment"
+        android:label="@string/basic_control_function_end_title"
+        tools:layout="@layout/fragment_basic_control">
+        <action
+            android:id="@+id/action_basicControlFragment_to_mainFragment"
+            app:destination="@id/mainFragment"
+            app:enterAnim="@anim/slide_in_left"
+            app:exitAnim="@anim/slide_out_right"
+            app:popUpTo="@id/mainFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/sectionControlSection1Fragment"
+        android:name="com.stclab.sample_android_single_activity.ui.fragments.SectionControlSection1Fragment"
+        android:label="@string/section_control_section1_title"
+        tools:layout="@layout/fragment_section_control_section1">
+        <action
+            android:id="@+id/action_sectionControlSection1Fragment_to_sectionControlSection2Fragment"
+            app:destination="@id/sectionControlSection2Fragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_sectionControlSection1Fragment_to_mainFragment"
+            app:destination="@id/mainFragment"
+            app:enterAnim="@anim/slide_in_left"
+            app:exitAnim="@anim/slide_out_right"
+            app:popUpTo="@id/mainFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/sectionControlSection2Fragment"
+        android:name="com.stclab.sample_android_single_activity.ui.fragments.SectionControlSection2Fragment"
+        android:label="@string/section_control_section2_title"
+        tools:layout="@layout/fragment_section_control_section2">
+        <action
+            android:id="@+id/action_sectionControlSection2Fragment_to_sectionControlEndFragment"
+            app:destination="@id/sectionControlEndFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_sectionControlSection2Fragment_to_mainFragment"
+            app:destination="@id/mainFragment"
+            app:enterAnim="@anim/slide_in_left"
+            app:exitAnim="@anim/slide_out_right"
+            app:popUpTo="@id/mainFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/sectionControlEndFragment"
+        android:name="com.stclab.sample_android_single_activity.ui.fragments.SectionControlEndFragment"
+        android:label="@string/section_control_end_title"
+        tools:layout="@layout/fragment_section_control_end">
+        <action
+            android:id="@+id/action_sectionControlEndFragment_to_mainFragment"
+            app:destination="@id/mainFragment"
+            app:enterAnim="@anim/slide_in_left"
+            app:exitAnim="@anim/slide_out_right"
+            app:popUpTo="@id/mainFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+
+</navigation> 
