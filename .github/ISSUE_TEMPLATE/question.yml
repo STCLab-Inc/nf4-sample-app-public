@@ -1,0 +1,60 @@
+name: Question
+description: Ask a question about the project
+title: "[QUESTION] "
+labels: ["question", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have a question about the project? We're here to help! Please fill out the form below.
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      description: Which platform is your question about?
+      options:
+        - Android
+        - Web
+        - Both
+        - General
+        - Setup/Installation
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What would you like to know?
+      placeholder: Ask your question here...
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Provide any relevant context about your question
+      placeholder: |
+        - What are you trying to achieve?
+        - What have you tried so far?
+        - Any specific version or environment details?
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Please provide information about your environment (if relevant)
+      placeholder: |
+        - OS: [e.g. Windows 10, macOS 12.0, Ubuntu 20.04]
+        - Browser: [e.g. Chrome 95, Firefox 94] (for web questions)
+        - Android Version: [e.g. Android 12] (for Android questions)
+        - Device: [e.g. Samsung Galaxy S21, iPhone 13]
+
+  - type: textarea
+    id: additional-info
+    attributes:
+      label: Additional Information
+      description: Any other information that might be helpful
+      placeholder: Any additional details, screenshots, or code snippets...
