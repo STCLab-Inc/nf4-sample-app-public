@@ -1,6 +1,6 @@
-# Contributing to NetFunnel Sample Applications
+# Contributing to NetFUNNEL Sample Applications
 
-Thank you for your interest in contributing to the NetFunnel Sample Applications! This document provides guidelines for contributing to this project.
+Thank you for your interest in contributing to the NetFUNNEL Sample Applications! This document provides guidelines for contributing to this project.
 
 ## Code of Conduct
 
@@ -132,4 +132,4 @@ By contributing to this project, you agree that your contributions will be licen
 
 ## Thank You
 
-Thank you for contributing to NetFunnel Sample Applications! Your contributions help make this project better for everyone.
+Thank you for contributing to NetFUNNEL Sample Applications! Your contributions help make this project better for everyone.

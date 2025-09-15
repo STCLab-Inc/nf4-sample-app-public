@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-We provide security updates for the following versions of NetFunnel Sample Applications:
+We provide security updates for the following versions of NetFUNNEL Sample Applications:
 
 | Version | Supported          |
 | ------- | ------------------ |

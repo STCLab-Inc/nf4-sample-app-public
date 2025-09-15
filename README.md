@@ -1,6 +1,6 @@
-# NetFunnel Sample Applications
+# NetFUNNEL Sample Applications
 
-This repository contains sample applications for NetFunnel practice, demonstrating various navigation patterns and architectures.
+This repository contains sample applications for NetFUNNEL practice, demonstrating various navigation patterns and architectures.
 
 ## Projects
 
