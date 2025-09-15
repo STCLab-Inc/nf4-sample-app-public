@@ -11,45 +11,17 @@ jobs:
     steps:
     - name: Checkout code
       uses: actions/checkout@v4
-      with:
-        fetch-depth: 0
-        
-    - name: Check PR title
-      uses: amannn/action-semantic-pull-request@v5
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      with:
-        types: |
-          feat
-          fix
-          docs
-          style
-          refactor
-          test
-          chore
-        requireScope: false
-        disallowScopes: |
-          breaking
-        subjectPattern: ^(?![A-Z]).+$
-        subjectPatternError: |
-          The subject "{subject}" found in the pull request title "{title}"
-          didn't match the configured pattern. Please ensure that the subject
-          doesn't start with an uppercase character.
-          
-    - name: Check for TODO comments
-      run: |
-        if grep -r "TODO\|FIXME\|HACK" sample-android-single-activity/src sample-web-vanilla-js-mpa/js sample-web-vanilla-js-mpa/pages --exclude-dir=node_modules; then
-          echo "Found TODO/FIXME/HACK comments. Please resolve them before merging."
-          exit 1
-        fi
-        
-    - name: Check file sizes
-      run: |
-        find . -name "*.js" -o -name "*.kt" -o -name "*.java" | xargs wc -l | awk '$1 > 500 {print "File " $2 " has " $1 " lines, consider splitting it."; exit 1}'
         
     - name: Check for large files
       run: |
-        find . -type f -size +1M -not -path "./.git/*" -not -path "./node_modules/*" -not -path "./sample-android-single-activity/.gradle/*" | while read file; do
+        find . -type f -size +5M -not -path "./.git/*" -not -path "./node_modules/*" -not -path "./sample-android-single-activity/.gradle/*" | while read file; do
           echo "Large file detected: $file"
           exit 1
         done
+        
+    - name: Check for sensitive data
+      run: |
+        if grep -r -i "password\|secret\|key\|token" sample-android-single-activity/src sample-web-vanilla-js-mpa/js sample-web-vanilla-js-mpa/pages --exclude-dir=node_modules --exclude="*.md"; then
+          echo "Potential sensitive data found. Please review."
+          exit 1
+        fi

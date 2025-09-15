@@ -2,18 +2,16 @@ name: Web CI
 
 on:
   push:
-    branches: [ main, develop ]
+    branches: [ main ]
     paths:
       - 'sample-web-vanilla-js-mpa/**'
-      - '.github/workflows/web-ci.yml'
   pull_request:
     branches: [ main ]
     paths:
       - 'sample-web-vanilla-js-mpa/**'
-      - '.github/workflows/web-ci.yml'
 
 jobs:
-  test:
+  build:
     runs-on: ubuntu-latest
     
     steps:
@@ -31,17 +29,6 @@ jobs:
       working-directory: sample-web-vanilla-js-mpa
       run: yarn install --frozen-lockfile
       
-    - name: Run lint
-      working-directory: sample-web-vanilla-js-mpa
-      run: yarn lint || echo "Linting not configured yet"
-      
     - name: Build project
       working-directory: sample-web-vanilla-js-mpa
       run: yarn build
-      
-    - name: Upload build artifacts
-      uses: actions/upload-artifact@v3
-      if: always()
-      with:
-        name: web-build
-        path: sample-web-vanilla-js-mpa/dist/

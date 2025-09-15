@@ -16,7 +16,7 @@ We take security vulnerabilities seriously. If you discover a security vulnerabi
 ### How to Report
 
 1. **DO NOT** create a public GitHub issue for security vulnerabilities
-2. Email us directly at: [INSERT SECURITY EMAIL ADDRESS]
+2. Create a private security advisory on GitHub
 3. Include the following information:
    - Description of the vulnerability
    - Steps to reproduce the issue
@@ -96,7 +96,7 @@ Security updates will be released as soon as possible after discovery and resolu
 
 ## Contact
 
-For security-related questions or concerns, please contact us at: [INSERT SECURITY EMAIL ADDRESS]
+For security-related questions or concerns, please create a GitHub issue with the "security" label.
 
 ## Acknowledgments
 

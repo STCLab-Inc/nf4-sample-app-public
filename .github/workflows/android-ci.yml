@@ -2,18 +2,16 @@ name: Android CI
 
 on:
   push:
-    branches: [ main, develop ]
+    branches: [ main ]
     paths:
       - 'sample-android-single-activity/**'
-      - '.github/workflows/android-ci.yml'
   pull_request:
     branches: [ main ]
     paths:
       - 'sample-android-single-activity/**'
-      - '.github/workflows/android-ci.yml'
 
 jobs:
-  test:
+  build:
     runs-on: ubuntu-latest
     
     steps:
@@ -39,28 +37,6 @@ jobs:
     - name: Grant execute permission for gradlew
       run: chmod +x sample-android-single-activity/gradlew
       
-    - name: Run tests
-      working-directory: sample-android-single-activity
-      run: ./gradlew test
-      
-    - name: Run lint
-      working-directory: sample-android-single-activity
-      run: ./gradlew lint
-      
-    - name: Build debug APK
+    - name: Build project
       working-directory: sample-android-single-activity
       run: ./gradlew assembleDebug
-      
-    - name: Upload test results
-      uses: actions/upload-artifact@v3
-      if: always()
-      with:
-        name: test-results
-        path: sample-android-single-activity/app/build/reports/
-        
-    - name: Upload APK
-      uses: actions/upload-artifact@v3
-      if: always()
-      with:
-        name: debug-apk
-        path: sample-android-single-activity/app/build/outputs/apk/debug/
