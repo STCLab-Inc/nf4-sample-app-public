@@ -1,0 +1,97 @@
+---
+description: This rule ensures that every project README file includes the canonical     "## License" section at the end of the document. It applies whenever a     README is created or modified. If any conflicting or missing license text     is detected, the agent must replace or insert the exact canonical license     block. This rule only applies to files named README (README.md, README.MD,     Readme.md, etc.).
+alwaysApply: false
+---
+# Cursor Rules — README License Enforcement
+
+## Purpose
+Ensure every project README explicitly states the license using a **single, canonical** block.
+
+## Scope
+- Applies to all repositories and all README files:
+  - `README.md`, `README.MD`, `Readme.md`, `README`
+- Applies when **creating** a new README or **editing** any existing README.
+
+## Mandatory Rule
+When generating or modifying any README, **include exactly one** “License” section that **matches this block verbatim** (case, punctuation, spacing, and line breaks must be identical). If a README already contains any “License”/“Licence”/“Licensing” section or conflicting license text, **replace it entirely** with the canonical block below.
+
+### Canonical License Block (exact — copy/paste only)
+```
+
+## License
+
+This project is proprietary and confidential. Unauthorized copying of any files in this repository, via any medium, is strictly prohibited.
+
+© 2025 STCLab. All rights reserved.
+
+```
+
+## Placement
+- Place the **License** section near the end of the README, after usage/installation/documentation sections.
+- Ensure there is a blank line before and after the block as shown.
+
+## Language & Formatting
+- Use **English** only for this section.
+- The heading must be exactly `## License`.
+- Preserve all spacing and newlines exactly as in the canonical block.
+
+## Conflict Handling
+- If any other license text exists (MIT/Apache/etc.) or a differently worded proprietary notice is present, **replace** it with the canonical block above.
+- If multiple “License” sections exist, consolidate to **one** canonical block.
+
+## Examples (What to do)
+- New README: include the canonical block at the bottom.
+- Existing README with “Licence” (British spelling): change heading to `## License` and apply the canonical block.
+
+## Non-Goals
+- Do not localize or paraphrase the license text.
+- Do not add additional terms or links inside the License section.
+
+---
+
+# Cursor Rules — README License Enforcement
+
+## Purpose
+Ensure every project README explicitly states the license using a **single, canonical** block.
+
+## Scope
+- Applies to all repositories and all README files:
+  - `README.md`, `README.MD`, `Readme.md`, `README`
+- Applies when **creating** a new README or **editing** any existing README.
+
+## Mandatory Rule
+When generating or modifying any README, **include exactly one** “License” section that **matches this block verbatim** (case, punctuation, spacing, and line breaks must be identical). If a README already contains any “License”/“Licence”/“Licensing” section or conflicting license text, **replace it entirely** with the canonical block below.
+
+### Canonical License Block (exact — copy/paste only)
+```
+
+## License
+
+This project is proprietary and confidential. Unauthorized copying of any files in this repository, via any medium, is strictly prohibited.
+
+© 2025 STCLab. All rights reserved.
+
+```
+
+## Placement
+- Place the **License** section near the end of the README, after usage/installation/documentation sections.
+- Ensure there is a blank line before and after the block as shown.
+
+## Language & Formatting
+- Use **English** only for this section.
+- The heading must be exactly `## License`.
+- Preserve all spacing and newlines exactly as in the canonical block.
+
+## Conflict Handling
+- If any other license text exists (MIT/Apache/etc.) or a differently worded proprietary notice is present, **replace** it with the canonical block above.
+- If multiple “License” sections exist, consolidate to **one** canonical block.
+
+## Examples (What to do)
+- New README: include the canonical block at the bottom.
+- Existing README with “Licence” (British spelling): change heading to `## License` and apply the canonical block.
+
+## Non-Goals
+- Do not localize or paraphrase the license text.
+- Do not add additional terms or links inside the License section.
+
+---
