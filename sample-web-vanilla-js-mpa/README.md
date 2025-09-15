@@ -240,4 +240,4 @@ npm run dev
 
 This project is proprietary and confidential. Unauthorized copying of any files in this repository, via any medium, is strictly prohibited.
 
-© 2024 STCLab. All rights reserved. 
+© 2025 STCLab. All rights reserved. 
