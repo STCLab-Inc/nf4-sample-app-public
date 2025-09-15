@@ -7,8 +7,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Basic Control (Code-based Integration) End - Sample Web</title>
 
-  <!-- NetFunnel Dynamic Loading (Method B) -->
-  <script src="/js/netfunnel-init.js"></script>
 
   <!-- Prevent FOUC -->
   <style>
@@ -51,14 +49,7 @@
     });
 
     window.addEventListener('load', function () {
-      if (typeof nfStop === 'function') {
-        nfStop({
-          projectKey: 'service_1',
-          segmentKey: 'test_liam_01'
-        }, function (response) {
-          console.log(response);
-        });
-      }
+      console.log('Page loaded successfully');
     })
   </script>
 </body>

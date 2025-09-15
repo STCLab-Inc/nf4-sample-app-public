@@ -1,6 +1,6 @@
 # Sample Web Project (Vanilla JS MPA)
 
-A simple multi-page application (MPA) built with Vanilla JavaScript and Bootstrap 5, with enhanced cross-environment compatibility.
+A simple multi-page application (MPA) built with Vanilla JavaScript and Bootstrap 5, demonstrating navigation patterns and cross-environment compatibility.
 
 ## Project Overview
 
@@ -240,4 +240,6 @@ npm run dev
 
 This project is proprietary and confidential. Unauthorized copying of any files in this repository, via any medium, is strictly prohibited.
 
-© 2025 STCLab. All rights reserved. 
+© 2025 STCLab. All rights reserved.
+
+See the [LICENSE](../LICENSE) file for details. 

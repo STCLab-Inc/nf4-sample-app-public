@@ -7,8 +7,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Main Page - Sample Web</title>
 
-  <!-- NetFunnel Dynamic Loading (Method B) -->
-  <script src="/js/netfunnel-init.js"></script>
 
   <!-- Prevent FOUC -->
   <style>
@@ -56,24 +54,6 @@
       document.documentElement.classList.add('loaded');
     });
   </script>
-
-  <!-- <script>
-    (async () => {
-      if (!('serviceWorker' in navigator)) return;
-      // Vite dev: http://localhost:5173 에서 /sw.js 로 접근됨
-      const reg = await navigator.serviceWorker.register('/sw.js');
-      await navigator.serviceWorker.ready;
-
-      // 콘솔에서 손쉽게 전환
-      window.nfNet = {
-        set: (mode, delayMs) => navigator.serviceWorker.controller?.postMessage({ __NF: { mode, delayMs } }),
-        stall: () => navigator.serviceWorker.controller?.postMessage({ __NF: { mode: 'stall' } }),
-        delay: (ms = 3000) => navigator.serviceWorker.controller?.postMessage({ __NF: { mode: 'delay', delayMs: ms } }),
-        drop: () => navigator.serviceWorker.controller?.postMessage({ __NF: { mode: 'drop' } }),
-        pass: () => navigator.serviceWorker.controller?.postMessage({ __NF: { mode: 'pass' } }),
-      };
-    })();
-  </script> -->
 
 </body>
 

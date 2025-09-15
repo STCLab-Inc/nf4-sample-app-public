@@ -1,13 +1,13 @@
 # Sample Android Single Activity
 
-This is a sample Android application demonstrating single activity architecture using Android Navigation Component with code-based integration patterns.
+This is a sample Android application demonstrating single activity architecture using Android Navigation Component.
 
 ## 📱 About This App
 
-This application showcases different navigation patterns for code-based integration:
+This application showcases different navigation patterns:
 
-- **Basic Control (Code-based Integration)**: Simple linear navigation flow with loading states
-- **Section Control (Code-based Integration)**: Multi-step navigation flow (Step 1/2 → Step 2/2 → Complete)
+- **Basic Control**: Simple linear navigation flow with loading states
+- **Section Control**: Multi-step navigation flow (Step 1/2 → Step 2/2 → Complete)
 
 ## 🏗️ Architecture
 
@@ -112,7 +112,7 @@ app/
 
 ### Navigation Flows
 
-1. **Main Screen**: Two navigation options for code-based integration
+1. **Main Screen**: Two navigation options
 2. **Basic Control Flow**: Simple linear flow (Main → Basic Control → Complete)
 3. **Section Control Flow**: Multi-step flow (Main → Section 1 → Section 2 → Complete)
 
@@ -222,4 +222,6 @@ Key dependencies used in this project:
 This project is proprietary and confidential. Unauthorized copying of any files in this repository, via any medium, is strictly prohibited.
 
 © 2025 STCLab. All rights reserved.
+
+See the [LICENSE](../LICENSE) file for details.
 

@@ -1,0 +1,70 @@
+---
+description: This rule ensures that every project includes proper STCLab proprietary licensing. It applies whenever README files are created or modified, and ensures consistency between README license sections and LICENSE file.
+alwaysApply: false
+---
+
+# Cursor Rules — STCLab License Enforcement
+
+## Purpose
+Ensure every project includes proper STCLab proprietary licensing with consistent formatting across README files and LICENSE file.
+
+## Scope
+- Applies to all repositories and all README files:
+  - `README.md`, `README.MD`, `Readme.md`, `README`
+- Applies when **creating** a new README or **editing** any existing README
+- Ensures LICENSE file exists and matches README license sections
+
+## Mandatory Rule
+When generating or modifying any README, **include exactly one** "License" section that **matches this block verbatim** (case, punctuation, spacing, and line breaks must be identical). If a README already contains any "License"/"Licence"/"Licensing" section or conflicting license text, **replace it entirely** with the canonical block below.
+
+### Canonical License Block (exact — copy/paste only)
+```
+
+## License
+
+This project is proprietary and confidential. Unauthorized copying of any files in this repository, via any medium, is strictly prohibited.
+
+© 2025 STCLab. All rights reserved.
+
+See the [LICENSE](LICENSE) file for details.
+
+```
+
+## LICENSE File Requirements
+- A `LICENSE` file must exist in the repository root
+- LICENSE file content must be:
+```
+Copyright (c) 2025 STCLab
+
+This project is proprietary and confidential. Unauthorized copying of any files in this repository, via any medium, is strictly prohibited.
+
+All rights reserved.
+```
+
+## Placement
+- Place the **License** section near the end of the README, after usage/installation/documentation sections
+- Ensure there is a blank line before and after the block as shown
+- LICENSE file should be in the repository root directory
+
+## Language & Formatting
+- Use **English** only for this section
+- The heading must be exactly `## License`
+- Preserve all spacing and newlines exactly as in the canonical block
+- LICENSE file links should use relative paths (`LICENSE` for root, `../LICENSE` for subdirectories)
+
+## Conflict Handling
+- If any other license text exists (MIT/Apache/etc.) or a differently worded proprietary notice is present, **replace** it with the canonical block above
+- If multiple "License" sections exist, consolidate to **one** canonical block
+- If LICENSE file is missing, create it with the required content
+- If LICENSE file has different content, update it to match the canonical format
+
+## Examples (What to do)
+- New README: include the canonical block at the bottom with LICENSE file reference
+- Existing README with "Licence" (British spelling): change heading to `## License` and apply the canonical block
+- Subdirectory README: use `../LICENSE` for the LICENSE file reference
+- Missing LICENSE file: create it with the canonical content
+
+## Non-Goals
+- Do not localize or paraphrase the license text
+- Do not add additional terms or links inside the License section beyond the LICENSE file reference
+- Do not use open source licenses (MIT, Apache, etc.) for STCLab projects
