@@ -1,0 +1,45 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Project specific ignores
+# Android
+sample-android-single-activity/.gradle/
+sample-android-single-activity/build/
+sample-android-single-activity/local.properties
+
+# iOS
+sample-ios-swift-single/build/
+sample-ios-swift-single/DerivedData/
+sample-ios-swift-single/*.xcworkspace
+sample-ios-swift-single/xcuserdata/
+
+# Web
+sample-web-vanilla-js-mpa/node_modules/
+sample-web-vanilla-js-mpa/dist/
+sample-web-vanilla-js-mpa/.vite/
+
+# Environment files
+.env
+.env.local
+.env.*.local

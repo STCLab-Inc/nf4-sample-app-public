@@ -14,14 +14,14 @@ jobs:
         
     - name: Check for large files
       run: |
-        find . -type f -size +5M -not -path "./.git/*" -not -path "./node_modules/*" -not -path "./sample-android-single-activity/.gradle/*" | while read file; do
+        find . -type f -size +5M -not -path "./.git/*" -not -path "./node_modules/*" -not -path "./sample-android-single-activity/.gradle/*" -not -path "./sample-ios-swift-single/build/*" | while read file; do
           echo "Large file detected: $file"
           exit 1
         done
         
     - name: Check for sensitive data
       run: |
-        if grep -r -i "password\|secret\|key\|token" sample-android-single-activity/src sample-web-vanilla-js-mpa/js sample-web-vanilla-js-mpa/pages --exclude-dir=node_modules --exclude="*.md"; then
+        if grep -r -i "password\|secret\|key\|token" sample-android-single-activity/src sample-web-vanilla-js-mpa/js sample-web-vanilla-js-mpa/pages sample-ios-swift-single/sample-ios-swift-single --exclude-dir=node_modules --exclude="*.md"; then
           echo "Potential sensitive data found. Please review."
           exit 1
         fi

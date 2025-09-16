@@ -40,7 +40,7 @@ This guide explains how to configure your GitHub repository for public contribut
 - `type: bug`, `type: enhancement`, `type: documentation`, `type: question`
 
 ### Platform
-- `platform: android`, `platform: web`, `platform: both`
+- `platform: android`, `platform: ios`, `platform: web`, `platform: both`
 
 ## ✅ Setup Checklist
 

@@ -15,6 +15,7 @@ Brief description of the changes in this PR.
 ## Platform
 
 - [ ] Android
+- [ ] iOS
 - [ ] Web
 - [ ] Both
 - [ ] Documentation only
@@ -40,6 +41,7 @@ Related to #(issue number)
 
 ### Manual Testing
 - [ ] Tested on Android device/emulator
+- [ ] Tested on iOS device/simulator
 - [ ] Tested on web browsers (Chrome, Firefox, Safari)
 - [ ] Tested responsive design
 - [ ] Tested accessibility features

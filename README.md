@@ -5,6 +5,7 @@ This repository contains sample applications for NetFUNNEL practice, demonstrati
 ## Projects
 
 - **Android Sample**: Complete Android application with single activity architecture
+- **iOS Sample**: Swift-based iOS application with single view architecture
 - **Web Sample**: JavaScript-based web application with multi-page architecture
 
 ## Getting Started
@@ -12,6 +13,7 @@ This repository contains sample applications for NetFUNNEL practice, demonstrati
 1. Clone this repository
 2. Choose the sample you want to explore:
    - For Android: Navigate to `sample-android-single-activity/` and follow the README
+   - For iOS: Navigate to `sample-ios-swift-single/` and follow the README
    - For Web: Navigate to `sample-web-vanilla-js-mpa/` and follow the README
 
 ## Features
@@ -22,6 +24,14 @@ This repository contains sample applications for NetFUNNEL practice, demonstrati
 - Material Design 3 UI components
 - Fragment-based navigation with animations
 - Dependency Injection using Dagger Hilt
+
+### iOS Sample
+- Single View Architecture with SwiftUI NavigationStack
+- MVVM Pattern with ObservableObject and @StateObject
+- Swift Concurrency for asynchronous operations
+- Custom Navigation Manager for centralized navigation control
+- Loading Dialog Manager for consistent loading states
+- iOS 17.0+ compatibility with Xcode 15.0+
 
 ### Web Sample
 - Vanilla JavaScript (ES6+) with ES Module support

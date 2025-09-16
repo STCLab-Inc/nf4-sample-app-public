@@ -15,6 +15,7 @@ body:
       description: Which platform is your question about?
       options:
         - Android
+        - iOS
         - Web
         - Both
         - General
@@ -50,6 +51,7 @@ body:
         - OS: [e.g. Windows 10, macOS 12.0, Ubuntu 20.04]
         - Browser: [e.g. Chrome 95, Firefox 94] (for web questions)
         - Android Version: [e.g. Android 12] (for Android questions)
+        - iOS Version: [e.g. iOS 15.0] (for iOS questions)
         - Device: [e.g. Samsung Galaxy S21, iPhone 13]
 
   - type: textarea

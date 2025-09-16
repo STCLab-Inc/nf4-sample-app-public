@@ -15,6 +15,7 @@ body:
       description: Which platform would this feature affect?
       options:
         - Android
+        - iOS
         - Web
         - Both
         - Documentation

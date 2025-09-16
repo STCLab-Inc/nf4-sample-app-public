@@ -15,6 +15,7 @@ body:
       description: Which platform is affected?
       options:
         - Android
+        - iOS
         - Web
         - Both
     validations:
@@ -69,6 +70,7 @@ body:
         - OS: [e.g. Windows 10, macOS 12.0, Ubuntu 20.04]
         - Browser: [e.g. Chrome 95, Firefox 94] (for web issues)
         - Android Version: [e.g. Android 12] (for Android issues)
+        - iOS Version: [e.g. iOS 15.0] (for iOS issues)
         - Device: [e.g. Samsung Galaxy S21, iPhone 13]
     validations:
       required: true

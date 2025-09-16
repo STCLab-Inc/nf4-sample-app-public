@@ -1,0 +1,40 @@
+name: iOS CI
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'sample-ios-swift-single/**'
+  pull_request:
+    branches: [ main ]
+    paths:
+      - 'sample-ios-swift-single/**'
+
+jobs:
+  build:
+    runs-on: macos-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+      
+    - name: Set up Xcode
+      uses: maxim-lobanov/setup-xcode@v1
+      with:
+        xcode-version: latest-stable
+        
+    - name: Build project
+      working-directory: sample-ios-swift-single
+      run: |
+        xcodebuild -project sample-ios-swift-single.xcodeproj \
+          -scheme sample-ios-swift-single \
+          -destination 'platform=iOS Simulator,name=iPhone 15,OS=latest' \
+          clean build
+          
+    - name: Run tests
+      working-directory: sample-ios-swift-single
+      run: |
+        xcodebuild -project sample-ios-swift-single.xcodeproj \
+          -scheme sample-ios-swift-single \
+          -destination 'platform=iOS Simulator,name=iPhone 15,OS=latest' \
+          test

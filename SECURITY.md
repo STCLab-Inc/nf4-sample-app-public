@@ -78,6 +78,16 @@ When using these sample applications:
 - Add proper input validation for all user inputs
 - Implement secure storage for sensitive data
 
+### iOS Sample
+
+- The sample uses placeholder API endpoints - replace with secure endpoints
+- Implement proper certificate pinning for production use
+- Add proper input validation for all user inputs
+- Use Keychain for secure storage of sensitive data
+- Implement proper App Transport Security (ATS) settings
+- Ensure iOS 17.0+ compatibility for security features
+- Use Swift Concurrency safely for asynchronous operations
+
 ### Web Sample
 
 - The sample uses HTTP - use HTTPS in production

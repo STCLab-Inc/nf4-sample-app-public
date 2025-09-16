@@ -57,6 +57,7 @@ Types: `feat`, `fix`, `docs`, `style`, `refactor`, `test`, `chore`
 
 Examples:
 - `feat(android): add new navigation pattern`
+- `feat(ios): add new SwiftUI component`
 - `fix(web): resolve routing issue in section2`
 - `docs: update README with new setup instructions`
 
@@ -70,6 +71,18 @@ Examples:
 - Follow MVVM architecture pattern
 - Use ViewBinding for UI components
 - Implement proper error handling
+
+### iOS Development
+
+- Follow [Swift API Design Guidelines](https://swift.org/documentation/api-design-guidelines/)
+- Use meaningful variable and function names
+- Add comments for complex logic
+- Follow MVVM architecture pattern with ObservableObject and @StateObject
+- Use SwiftUI NavigationStack for single view architecture
+- Implement proper error handling with Result types
+- Use Swift Concurrency for asynchronous operations
+- Follow iOS Human Interface Guidelines
+- Use Xcode 15.0+ and target iOS 17.0+
 
 ### Web Development
 
@@ -94,6 +107,14 @@ Examples:
 
 - Write unit tests for business logic
 - Test UI components when applicable
+- Ensure all tests pass before submitting PR
+
+### iOS Testing
+
+- Write unit tests for business logic
+- Test SwiftUI components when applicable
+- Use XCTest framework for testing
+- Test on iOS 17.0+ devices and simulators
 - Ensure all tests pass before submitting PR
 
 ### Web Testing
