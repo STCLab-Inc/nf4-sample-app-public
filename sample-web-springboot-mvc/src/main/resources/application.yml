@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: sample-web-springboot-mvc
+  
+  thymeleaf:
+    cache: false
+    prefix: classpath:/templates/
+    suffix: .html
+    mode: HTML
+  
+  web:
+    resources:
+      static-locations: classpath:/static/
+
+server:
+  port: 8080
+
+app:
+  navigation:
+    delay: 1000
+

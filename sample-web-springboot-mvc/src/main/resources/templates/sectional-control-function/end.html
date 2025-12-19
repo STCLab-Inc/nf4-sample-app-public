@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Section Control (Code-based Integration) Section End - Sample Web</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+
+<body>
+  <div class="container">
+    <h1 class="page-title">Section Control (Code-based Integration) Section End</h1>
+    <div class="row">
+      <div class="col-md-12 text-center">
+        <p>This is the Section Control (Code-based Integration) end page.</p>
+        <div class="nav-buttons">
+          <button id="btn-back-to-main" class="btn btn-primary">Return to Main Page</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Application JS -->
+  <script type="module">
+    import { setupNavButton } from '/js/navigation.js';
+    
+    document.addEventListener('DOMContentLoaded', () => {
+      console.log('Sectional control function end page loaded');
+      
+      // Setup back button
+      setupNavButton('btn-back-to-main', '/');
+    });
+  </script>
+  <script>
+    window.addEventListener('load', function () {
+      console.log('Page loaded successfully');
+    });
+  </script>
+</body>
+
+</html>
+
